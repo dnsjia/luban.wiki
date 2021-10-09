@@ -61,8 +61,10 @@ $ kubectl get --raw /apis/metrics.k8s.io/v1beta1  | jq
   ]
 }
 执行以下命令，检查节点占用性能情况。示例如下：
+```
 $ kubectl top nodes
 NAME    CPU(cores)   CPU%   MEMORY(bytes)   MEMORY%
 test1   1382m        35%    2943Mi          44%
 test2   397m         10%    3316Mi          49%
 test3   81m          8%     464Mi           77%
+```
